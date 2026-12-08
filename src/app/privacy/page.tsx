@@ -4,12 +4,12 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Privacy",
   description:
-    "Built for the drone community. No tracking, no account, no ads. All study content sourced from public FAA documents.",
+    "Built for the drone community. No account, no ads, no cross-site tracking. All study content sourced from public FAA documents.",
   alternates: { canonical: "https://www.107license.com/privacy" },
   openGraph: {
     title: "Privacy · 107 License",
     description:
-      "Built for the drone community. No tracking, no account, no ads.",
+      "Built for the drone community. No account, no ads, no cross-site tracking.",
     url: "https://www.107license.com/privacy",
     images: [
       {
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Privacy · 107 License",
-    description: "No tracking. No account. Free forever.",
+    description: "No account. No ads. Free forever.",
     images: ["https://www.107license.com/opengraph-image"],
   },
   robots: { index: true, follow: true },
@@ -34,12 +34,21 @@ export default function PrivacyPage() {
     <div className="page-shell">
       <header className="page-header">
         <span className="eyebrow">Privacy</span>
-        <h1 className="page-title">No tracking. No account. Free forever.</h1>
+        <h1 className="page-title">No account. No ads. Free forever.</h1>
         <p className="lede">
           This site exists to help people pass their FAA Part 107 exam without paying. Privacy is
-          part of that promise — nothing about you is harvested, sold, or stored on our servers.
+          part of that promise — nothing about you is sold, and your study progress never leaves your
+          device.
         </p>
       </header>
+
+      <section className="card card-pad" style={{ marginBottom: "1rem" }}>
+        <p className="tile-copy">
+          <strong>Update, December 7, 2026:</strong> we added Vercel Web Analytics to count page views
+          in aggregate. What it collects is described under &ldquo;Anonymous page-view
+          analytics&rdquo; below.
+        </p>
+      </section>
 
       <section className="card card-pad" style={{ display: "grid", gap: "1.2rem" }}>
         <div>
@@ -51,11 +60,19 @@ export default function PrivacyPage() {
         </div>
 
         <div>
-          <h2 className="section-title">No analytics, no tracking, no ads</h2>
+          <h2 className="section-title">Anonymous page-view analytics. No ads.</h2>
           <p className="tile-copy">
-            There are no analytics scripts, no advertising pixels, no fingerprinting, no
-            third-party trackers — none of the surveillance the rest of the web ships with. The
-            page you load contains only the assets needed to render the page.
+            We use <strong>Vercel Web Analytics</strong> to count page views in aggregate, so we
+            can see which study pages people actually use. According to Vercel&rsquo;s
+            documentation, it works without third-party cookies and identifies visitors only by a
+            hash of the incoming request, with visitor sessions discarded after 24 hours. Each page
+            view records the time, page URL, referrer, approximate location (country, region, city),
+            browser, operating system, and device type. That data is not tied to any individual or
+            IP address and cannot be used to follow you across other websites. We see only
+            aggregate counts.
+          </p>
+          <p className="tile-copy">
+            There are no advertising pixels and no third-party ad or marketing trackers.
           </p>
         </div>
 
@@ -86,7 +103,8 @@ export default function PrivacyPage() {
             The site is hosted on <strong>Vercel</strong>. Vercel collects standard request logs
             (IP, user-agent, requested URL) that any web server collects, used solely for
             operational purposes such as detecting abuse and routing traffic to the right region.
-            See Vercel&rsquo;s privacy policy for their handling.
+            Vercel also runs the page-view analytics described above. See Vercel&rsquo;s privacy
+            policy for their handling.
           </p>
         </div>
 
@@ -94,7 +112,8 @@ export default function PrivacyPage() {
           <h2 className="section-title">Cookies</h2>
           <p className="tile-copy">
             We set no cookies. Vercel may set platform cookies for routing, but nothing the app
-            controls or reads.
+            controls or reads. Vercel states that its Web Analytics works without third-party
+            cookies.
           </p>
         </div>
 
@@ -110,9 +129,8 @@ export default function PrivacyPage() {
         <div>
           <h2 className="section-title">Changes</h2>
           <p className="tile-copy">
-            If anything ever changes about the data practices on this site, this page will be
-            updated with a clear note at the top. We don&rsquo;t plan to change anything — but if
-            we ever do, you&rsquo;ll see it here first.
+            If anything changes about the data practices on this site, this page will be updated
+            with a clear, dated note at the top, like the analytics note above.
           </p>
         </div>
 
@@ -120,8 +138,8 @@ export default function PrivacyPage() {
           <h2 className="section-title">Privacy questions?</h2>
           <p className="tile-copy">
             Email{" "}
-            <a href="mailto:support@107license.com" className="email-link">
-              support@107license.com
+            <a href="mailto:info@nuromind.io" className="email-link">
+              info@nuromind.io
             </a>
             {" "}with any privacy concerns or data-related requests.
           </p>

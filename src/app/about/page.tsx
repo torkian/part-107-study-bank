@@ -116,8 +116,8 @@ export default function AboutPage() {
               <li>Buy us a coffee (donation link coming soon)</li>
               <li>
                 Send a typo, content correction, or feature idea to{" "}
-                <a href="mailto:support@107license.com" className="email-link">
-                  support@107license.com
+                <a href="mailto:info@nuromind.io" className="email-link">
+                  info@nuromind.io
                 </a>
               </li>
             </ul>
@@ -132,8 +132,8 @@ export default function AboutPage() {
           <h2 className="section-title">Get in touch</h2>
           <p className="tile-copy">
             Found a wrong answer? Want a topic added? Have an idea for a new feature? Email{" "}
-            <a href="mailto:support@107license.com" className="email-link">
-              support@107license.com
+            <a href="mailto:info@nuromind.io" className="email-link">
+              info@nuromind.io
             </a>
             . Real human reads every message. Corrections ship fast.
           </p>

@@ -1,0 +1,13 @@
+# Keep `vercel deploy` uploads in line with .gitignore (the CLI does not read .gitignore).
+/node_modules
+/.next
+/out
+.env*
+*.log
+*.tsbuildinfo
+
+# Working materials — not part of the shipped product
+/figures-pdf
+/youtube
+/scratch
+/research/audit

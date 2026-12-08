@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import { AppIcon } from "@/components/AppIcon";
 import SiteHeader from "@/components/SiteHeader";
 import "./globals.css";
@@ -94,7 +95,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                   <span className="footer-col-title">About</span>
                   <a href="/about">About</a>
                   <a href="/privacy">Privacy</a>
-                  <a href="mailto:support@107license.com">Contact / Report issue</a>
+                  <a href="mailto:info@nuromind.io">Contact / Report issue</a>
                 </div>
               </div>
               <div className="footer-disclaimer">
@@ -102,12 +103,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 <span className="footer-meta">
                   <span className="footer-dot" aria-hidden="true" />
                   <AppIcon name="shield" />
-                  Local-only progress · No tracking
+                  Local-only progress · No ads · No account
                 </span>
               </div>
             </div>
           </footer>
         </div>
+        <Analytics />
       </body>
     </html>
   );

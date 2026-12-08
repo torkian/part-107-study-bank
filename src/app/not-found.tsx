@@ -144,8 +144,8 @@ export default function NotFound() {
 
         <p className="nf-contact">
           Followed a link from somewhere and landed here? Tell us where so we can fix it:{" "}
-          <a href="mailto:support@107license.com" className="email-link">
-            support@107license.com
+          <a href="mailto:info@nuromind.io" className="email-link">
+            info@nuromind.io
           </a>
         </p>
       </div>
